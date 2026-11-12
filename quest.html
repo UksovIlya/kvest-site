@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru" data-bs-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Квест — Поиграем?</title>
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100" data-p="quest">
+  <!-- Страница квеста: содержимое рисует pages.js (initQuest) по номеру из адреса -->
+  <main class="flex-grow-1 container py-5">
+    <div id="qd"></div>
+
+    <!-- Отзывы об этом квесте (reviews.js) -->
+    <section class="mt-5" id="qrev"></section>
+
+    <h2 class="h3 mt-5 mb-4">Похожие квесты</h2>
+    <div class="row row-cols-1 row-cols-md-3 g-4" id="sim"></div>
+  </main>
+
+  <script src="vendor/bootstrap.bundle.min.js"></script>
+  <script src="scripts/data.js"></script>
+  <script src="scripts/storage.js"></script>
+  <script src="scripts/layout.js"></script>
+  <script src="scripts/support.js"></script>
+  <script src="scripts/reviews.js"></script>
+  <script src="scripts/pages.js"></script>
+</body>
+
+</html>

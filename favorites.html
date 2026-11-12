@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru" data-bs-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Избранное — Поиграем?</title>
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100" data-p="favorites">
+  <!-- Избранные квесты (pages.js → initFavorites) -->
+  <main class="flex-grow-1 container py-5">
+    <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+      <h1 class="mb-0">Избранное</h1>
+      <button type="button" class="btn btn-ghost" id="favClear">Очистить список</button>
+    </div>
+    <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4" id="favList"></div>
+  </main>
+
+  <script src="vendor/bootstrap.bundle.min.js"></script>
+  <script src="scripts/data.js"></script>
+  <script src="scripts/storage.js"></script>
+  <script src="scripts/layout.js"></script>
+  <script src="scripts/support.js"></script>
+  <script src="scripts/pages.js"></script>
+</body>
+
+</html>

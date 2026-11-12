@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru" data-bs-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>О нас — Поиграем?</title>
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100" data-p="about">
+  <!-- О нас: миссия, планы, контакты, форма. Вопросы FAQ лежат в pages.js (FAQ) -->
+  <main class="flex-grow-1 container py-5">
+    <h1 class="mb-3">О нас</h1>
+    <p class="lead text-body-secondary col-lg-8">Мы делаем квесты, в которых вы не наблюдатель, а главный
+      герой. У каждой комнаты своя легенда, свои загадки и свой финал.</p>
+    <div class="row g-4 my-4">
+      <div class="col-md-6">
+        <div class="card h-100 p-4">
+          <h2 class="h4">Наша миссия</h2>
+          <p class="mb-0">Дарить эмоции, которые хочется пересказывать друзьям. За один час вы успеете
+            испугаться, посмеяться и почувствовать, что команда справилась вместе.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card h-100 p-4">
+          <h2 class="h4">Планы</h2>
+          <ul class="ticks mb-0">
+            <li>Открыть три новые локации</li>
+            <li>Запустить квест в виртуальной реальности</li>
+            <li>Добавить сценарии для детей от 6 лет</li>
+            <li>Подключить оплату онлайн</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card h-100 p-4">
+          <h2 class="h4">Контакты</h2>
+          <ul class="list-unstyled">
+            <li>Москва, ул. Лесная, 14</li>
+            <li>Ежедневно с 10:00 до 23:00</li>
+            <li><a href="tel:88005550142">8 800 555-01-42</a></li>
+            <li><a href="mailto:hello@poigraem.ru">hello@poigraem.ru</a></li>
+          </ul>
+          <div class="d-flex gap-2"><a class="btn btn-ghost" href="#">ВКонтакте</a><a class="btn btn-ghost"
+              href="#">Telegram</a></div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <form class="card h-100 p-4" id="feedback">
+          <h2 class="h4 mb-3">Напишите нам</h2><label class="form-label" for="fn">Имя</label><input
+            class="form-control mb-3" id="fn" required><label class="form-label" for="fe">Почта</label><input
+            type="email" class="form-control mb-3" id="fe" required><label class="form-label"
+            for="fm">Сообщение</label><textarea class="form-control mb-3" id="fm" rows="3"
+            required></textarea><button class="btn btn-gold align-self-start">Отправить сообщение</button>
+        </form>
+      </div>
+    </div>
+    <section class="mt-5" aria-labelledby="location-title">
+      <h2 class="h3 mb-3" id="location-title">Где нас найти</h2>
+      <div class="card p-2 p-md-3">
+        <div class="row g-3 align-items-stretch">
+          <div class="col-lg-4 p-3">
+            <h3 class="h5">Ждём вас в гости!</h3>
+            <p class="text-body-secondary mb-2">Москва, ул. Лесная, 14</p>
+            <p class="text-body-secondary mb-3"><a href="tel:88005550142">8 800 555-01-42</a> (с 10:00 до 23:00)</p>
+            <p class="text-body-secondary mb-3"><a href="mailto:hello@poigraem.ru">hello@poigraem.ru</a></p>
+            <a class="btn btn-gold" href="https://yandex.ru/maps/?text=Москва%2C%20ул.%20Лесная%2C%2014" target="_blank" rel="noopener">Построить маршрут</a>
+          </div>
+          <div class="col-lg-8">
+            <div class="map-frame">
+              <iframe title="Карта: Москва, улица Лесная, 14" src="https://yandex.ru/map-widget/v1/?text=Москва%2C%20ул.%20Лесная%2C%2014" loading="lazy" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <h2 class="h3 mt-5 mb-4">Частые вопросы</h2>
+    <div class="accordion" id="faq"></div>
+  </main>
+  <script src="vendor/bootstrap.bundle.min.js"></script>
+  <script src="scripts/data.js"></script>
+  <script src="scripts/storage.js"></script>
+  <script src="scripts/layout.js"></script>
+  <script src="scripts/support.js"></script>
+  <script src="scripts/pages.js"></script>
+</body>
+
+</html>

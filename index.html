@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ru" data-bs-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Поиграем? — квесты в реальности</title>
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100" data-p="index">
+  <main class="flex-grow-1">
+    <!-- Заглавный блок: название, описание, кнопки, фото -->
+    <section class="hero py-5">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <h1>Поиграем?</h1>
+            <p class="lead text-body-secondary my-4">Множество комнат, в которых вы — главные герои. Страшные
+              истории, фантастика и семейные приключения: час игры, после которого есть что рассказать.</p>
+            <div class="d-flex flex-wrap gap-2"><a class="btn btn-gold btn-lg" href="quests.html">Выбрать
+                квест</a><a class="btn btn-ghost btn-lg" href="booking.html">Забронировать</a></div>
+          </div>
+          <div class="col-lg-5"><img class="hero-img w-100" src="images/images-5.jpeg"
+              alt="Квест «Проклятый город»"></div>
+        </div>
+      </div>
+    </section>
+    <!-- Счётчики (число берётся из data-n, анимация в pages.js) -->
+    <section class="py-4">
+      <div class="container">
+        <div class="row row-cols-2 row-cols-md-4 g-3 text-center">
+          <div class="col">
+            <div class="border rounded-4 p-3 h-100">
+              <div class="h2 mb-0" data-n="10">10</div>квестов
+            </div>
+          </div>
+          <div class="col">
+            <div class="border rounded-4 p-3 h-100">
+              <div class="h2 mb-0" data-n="12400" data-f="+">12 400+</div>игроков
+            </div>
+          </div>
+          <div class="col">
+            <div class="border rounded-4 p-3 h-100">
+              <div class="h2 mb-0">4,9</div>средняя оценка
+            </div>
+          </div>
+          <div class="col">
+            <div class="border rounded-4 p-3 h-100">
+              <div class="h2 mb-0" data-n="6">6</div>категорий
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Категории (кнопки рисует pages.js из CATEGORIES) -->
+    <section class="py-5">
+      <div class="container">
+        <h2 class="h3 mb-4">Выбирайте по настроению</h2>
+        <div class="d-flex flex-wrap gap-2" id="cats"></div>
+      </div>
+    </section>
+    <!-- Популярные квесты (карточки рисует pages.js; какие именно — FEATURED_IDS) -->
+    <section class="py-4">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <h2 class="h3 mb-0">Популярные квесты</h2><a class="btn btn-ghost" href="quests.html">Все квесты</a>
+        </div>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-4" id="feat"></div>
+      </div>
+    </section>
+    <!-- Как это работает: три шага -->
+    <section class="py-5">
+      <div class="container">
+        <h2 class="h3 mb-4">Как это работает</h2>
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <div class="col">
+            <div class="card h-100 p-4">
+              <div class="step">1</div>
+              <h3 class="h5 mt-2">Выберите квест</h3>
+              <p class="mb-0 text-body-secondary">Отфильтруйте по категории, времени и наличию актёров.</p>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100 p-4">
+              <div class="step">2</div>
+              <h3 class="h5 mt-2">Забронируйте время</h3>
+              <p class="mb-0 text-body-secondary">Укажите дату, количество игроков и свободный слот.</p>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100 p-4">
+              <div class="step">3</div>
+              <h3 class="h5 mt-2">Приходите и играйте</h3>
+              <p class="mb-0 text-body-secondary">Мы расскажем правила, а дальше вы сами по себе.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Отзывы игроков -->
+    <section class="py-4">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <h2 class="h3 mb-0">Отзывы игроков</h2>
+          <a class="btn btn-ghost" href="reviews.html">Все отзывы</a>
+        </div>
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <div class="col">
+            <div class="card h-100 p-4 gap-2">
+              <div class="stars">★★★★★</div>
+              <p class="mb-0">Актёры сыграли так, что мы визжали всей командой. Лучший хоррор-квест, где мы
+                были.</p>
+              <div class="mt-auto small text-body-secondary">Мария К., квест «Проклятый город»</div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100 p-4 gap-2">
+              <div class="stars">★★★★★</div>
+              <p class="mb-0">Логичные загадки, подсказки нужны по делу. Вышли за 54 минуты и сразу записались
+                на следующий.</p>
+              <div class="mt-auto small text-body-secondary">Дмитрий Л., квест «Код предтеч»</div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100 p-4 gap-2">
+              <div class="stars">★★★★★</div>
+              <p class="mb-0">Отличный формат для двоих: после игры пошли ужинать и до сих пор вспоминаем.</p>
+              <div class="mt-auto small text-body-secondary">Алина и Сергей, квест «Свидание вслепую»</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Блок «Готовы играть?» -->
+    <section class="py-5">
+      <div class="container">
+        <div class="band p-5 text-center">
+          <h2 class="h3 mb-3">Готовы играть?</h2><a class="btn btn-gold btn-lg"
+            href="booking.html">Забронировать</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="vendor/bootstrap.bundle.min.js"></script>
+  <script src="scripts/data.js"></script>
+  <script src="scripts/storage.js"></script>
+  <script src="scripts/layout.js"></script>
+  <script src="scripts/support.js"></script>
+  <script src="scripts/pages.js"></script>
+</body>
+
+</html>

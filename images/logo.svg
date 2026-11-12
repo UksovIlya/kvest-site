@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="132" viewBox="0 0 520 132" role="img" aria-labelledby="title">
+<title id="title">Поиграем?</title>
+<g transform="translate(8 8)">
+  <rect x="4" y="8" width="112" height="112" rx="30" fill="#f2b84b" transform="rotate(-8 60 64)"/>
+  <rect x="28" y="31" width="66" height="66" rx="18" fill="#17102a" transform="rotate(8 61 64)"/>
+  <circle cx="47" cy="51" r="6" fill="#f2b84b"/><circle cx="75" cy="51" r="6" fill="#f2b84b"/>
+  <circle cx="61" cy="65" r="6" fill="#f2b84b"/><circle cx="47" cy="79" r="6" fill="#f2b84b"/><circle cx="75" cy="79" r="6" fill="#f2b84b"/>
+</g>
+<text x="138" y="88" font-family="Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="-2" fill="#f5f1ff">Поиграем<tspan fill="#f2b84b">?</tspan></text>
+</svg>
